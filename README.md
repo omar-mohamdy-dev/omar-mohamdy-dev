@@ -1,10 +1,19 @@
 # Omar Mohamdy
 
-I’m a Computer Science and Engineering student at Lehigh University interested in full-stack development and applied machine learning. My experience includes teaching Java programming labs and evaluating machine learning models in Python.
+I study Computer Science and Engineering at Lehigh University. I build full-stack applications and am interested in applied machine learning. I’ve taught Java programming labs and evaluated machine learning models in Python.
 
-## Selected projects
+## Selected work
 
-- **The Buzz** — A makerspace reservation app with equipment outage recovery and a priority waitlist. The project uses Vue, Java, and PostgreSQL and tests overlapping reservation requests against a real database.
-- **[HealthCoord](https://github.com/omar-mohamdy-dev/HealthCoord)** — A healthcare workflow prototype for tracking durable medical equipment orders, from clinic intake through vendor fulfillment. Built with Next.js, NestJS, Prisma, and PostgreSQL.
+### [MakerFlow](https://github.com/omar-mohamdy-dev/the-buzz)
+
+An individual makerspace booking app built with Vue, Java, and PostgreSQL. When a machine goes offline, MakerFlow moves affected bookings to a compatible machine at the same time or gives members priority on the waitlist. PostgreSQL prevents overlapping bookings, and the integration suite exercises simultaneous requests against a real database.
+
+[Setup, screenshots, and outage walkthrough](https://github.com/omar-mohamdy-dev/the-buzz#readme) · [GitHub Actions](https://github.com/omar-mohamdy-dev/the-buzz/actions)
+
+### [HealthCoord](https://github.com/omar-mohamdy-dev/HealthCoord)
+
+A prototype for coordinating durable medical equipment orders from clinic intake through vendor fulfillment. It uses Next.js, NestJS, Prisma, and PostgreSQL. The repository includes a role-based workflow, an audit history, and architecture notes.
+
+[Project overview and setup](https://github.com/omar-mohamdy-dev/HealthCoord#readme)
 
 [LinkedIn](https://www.linkedin.com/in/omar-mohamdy-380ba5320/)
